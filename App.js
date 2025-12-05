@@ -3,7 +3,7 @@ import {useState, useEffect} from 'react'
 import { LinearGradient } from 'expo-linear-gradient';
 import {SafeAreaView, SafeAreaProvider} from 'react-native-safe-area-context';
 
-const API_KEY = 'TuAPIKeyAqui';
+const API_KEY = 'aac46a8953c5cdd3cc1cce4e1c3c3b07';
 
 const getDayName = (dateString) => {
     const days = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"];
